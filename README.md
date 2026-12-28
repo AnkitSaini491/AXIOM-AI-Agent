@@ -23,11 +23,6 @@ AXIOM is a Python-based interactive assistant and data analytics dashboard devel
 - NumPy
 Installation
 
-git clone https://github.com/YOUR-USERNAME/AXIOM-AI-Agent.git
-cd AXIOM-AI-Agent
-pip install -r requirements.txt
-Run Project
-
 streamlit run app.py
 
  Project Modules
